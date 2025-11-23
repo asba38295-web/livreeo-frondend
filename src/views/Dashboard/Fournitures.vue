@@ -192,10 +192,17 @@
 
 
    <div v-if="showModel" class="fixed inset-0 bg-[#000000] bg-opacity-50 flex items-center justify-center" >
-<div class="w-[794x] h-[342px] bg-[#ffffff]"></div>
+  
+
+    <div class="bg-[#ffffff] w-[794px] h-[855px]">
+     <input type="image" src="" alt="" class="absolute border-[#004079] w-[794px] h-[855px] rounded-full">
+
+     <input type="text" placeholder="test" class=" absolute border-[#004079] w-[218px] h-[64px] rounded-full">
+     <button @click="showModel = false" class="">exit</button>
+    </div>
+</div>
 
      
-   </div>
 
 
 

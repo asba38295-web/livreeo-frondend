@@ -172,6 +172,20 @@
     placeholder="Collége">
 </div>
 
+<div class="flex items-center justify-center gap-[60px] mt-[70px]">
+   <button @click="showModal = false " class=" bg-[#EF4747] w-[227px] font-medium h-[55px] text-[19px] text-[#ffffff] rounded-full ">
+Annuler
+<img src="../../assets/e.svg" alt="exir" class="absolute items-center justify-center" srcset="">
+   </button>
+
+
+   <button class=" bg-[#75E562] w-[227px] text-[19px] font-medium text-[#ffffff] h-[55px] rounded-full ">
+Confirmer
+<img src="../../assets/o.svg" alt="link" class="absolute items-center justify-center" srcset="">
+
+   </button>
+</div>
+
   </div>
 </div>
 

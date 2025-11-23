@@ -32,6 +32,7 @@ import Login from '../views/Login/LoginPage.vue'
 
 import Statistiques from "../views/Dashboard/Statistiques.vue"
 import Produits from "../views/Dashboard/Produits.vue"
+//import Prouduits from "../views/Dashboard/Produits.vue"
 import Categories from "../views/Dashboard/Categories.vue"
 import Ecoles from "../views/Dashboard/Ecoles.vue"
 import Classes from "../views/Dashboard/Classes.vue"

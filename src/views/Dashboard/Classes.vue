@@ -170,14 +170,9 @@
       <button @click="showModal = true" class="absolute left-[399px] top-[98px] w-[283px] text-[#FFFFFF] text-[16px]  h-[57px] bg-[#004079] rounded-full">
         + Ajouter une categorie
     </button>
+</div>
 
-
-
-
-
-
-<!--open [page 2]-->
-<div v-if="showModal = true" class="fixed inset-0 bg-[#000000] bg-opacity-50 flex items-center justify-center">
+    <div v-if="showModal" class="fixed inset-0 bg-[#000000] bg-opacity-50 flex items-center justify-center">
 
 
 <div class="absolute bg-[#ffffff] w-[794px] h-[342px]">
@@ -248,14 +243,16 @@
       
       <!-- Status indicator -->
       <div class="left-[717px] absolute w-[49px] h-[23px] bg-[#75E562] rounded-full flex items-center justify-end pr-[6px]">
-        <div class="w-[17px] h-[17px] bg-white rounded-full"></div>
-      </div>
-      
+  <input type="radio" class="w-[17px] h-[17px] bg-[#ffffff] rounded-full appearance-none checked:bg-white">
+     </div>
       <!-- Action buttons -->
       <div class="left-[966px] absolute w-[25px] h-[26px]"></div>
       <div class="left-[929px] absolute w-[26px] h-[26px]"></div>
     </div>
-  </div>
+
+
+
+
 
 
 

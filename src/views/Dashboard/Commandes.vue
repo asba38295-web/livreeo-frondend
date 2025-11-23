@@ -162,7 +162,7 @@
     <div class="bg-[#ffffff]  w-[794px] h-[324px] ">
         
         <button @click="showModal = false" class="absolute ml-[730px]">
-          <img src="../../assets/exit.svg" alt="">
+          <img src="../../assets/exit.svg" alt="exit">
         </button>
         </div>
 
@@ -256,11 +256,9 @@
               :style="{ top: `${316 + index * 49}px` }">
         <!-- Delete icon - simplified version -->
         <div class="relative w-full h-full">
-          <div class="absolute left-[16.66%] right-[16.67%] top-[29.16%] bottom-[70.84%] border-t border-[#00B8D0]"></div>
-          <div class="absolute left-[41.66%] right-[58.34%] top-[45.84%] bottom-[29.16%] border-l border-[#00B8D0]"></div>
-          <div class="absolute left-[58.34%] right-[41.66%] top-[45.84%] bottom-[29.16%] border-r border-[#00B8D0]"></div>
-          <div class="absolute left-[20.84%] right-[20.83%] top-[29.16%] bottom-[12.51%] border-b border-[#00B8D0]"></div>
-          <div class="absolute left-[37.5%] right-[37.5%] top-[12.5%] bottom-[70.83%] border-t border-[#00B8D0]"></div>
+          <div class="flex gap-2"></div>
+          <img class="" src="../../assets/look.svg" alt="dele">
+          <img src="../../assets/delet.svg" alt="">
         </div>
       </button>
     </div>

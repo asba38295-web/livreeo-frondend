@@ -206,8 +206,7 @@ class="absolute top-[98px] bg-[#004079] text-[#FFFFFF] text-[16px] rounded-[40px
       v-for="(item, index) in items" 
       :key="index"
       class="absolute w-[106px] h-[24px] left-[646px] font-poppins font-medium text-[16px] leading-[24px] text-[#004079]"
-      :class="`top-${topPositions[index]}`"
-    >
+      :class="`top-${topPositions[index]}`">
       Sac a dos Pls
     </div>
  
@@ -283,17 +282,17 @@ const showOverlaye = ref(false);
 
   //import profilImage from '../../assets/profil.svg';
 
-  export default {
-    name: 'Dashboard',
+  //export default {
+   // name: 'Dashboard',
 
-    data() {
-    return {
-      items: Array(6).fill({}),
-      topPositions: ['[387px]', '[458px]', '[529px]', '[600px]', '[671px]', '[742px]']
-    }
-  }
+  //  data() {
+   // return {
+     // items: Array(6).fill({}),
+      //topPositions: ['[387px]', '[458px]', '[529px]', '[600px]', '[671px]', '[742px]']
+   //// }
+  //}
 
-  }
+  //}
   </script>
   
   <style>
